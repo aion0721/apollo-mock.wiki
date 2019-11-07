@@ -14,8 +14,13 @@ Welcome to the apollo-mock wiki!
 ## ステージング領域へ移動(コミットするファイルの選定)
 ` git add . `
 
+## 対象ファイル確認
+` git status `
+
 ## コミット
 ` git commit -m "this is comment"`
 
 ## サーバーへプッシュ
 ` git push origin dev`
+
+-> このあと、サイトからプルリクを送る。
