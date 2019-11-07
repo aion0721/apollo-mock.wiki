@@ -24,3 +24,9 @@ Welcome to the apollo-mock wiki!
 ` git push origin dev`
 
 -> このあと、サイトからプルリクを送る。
+
+
+
+# その他
+## 参考文献
+[本家](https://github.com/aion0721/apollo-mock/wiki/Home/_edit)
