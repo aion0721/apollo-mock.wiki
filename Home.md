@@ -9,3 +9,13 @@ Welcome to the apollo-mock wiki!
 
 ## ブランチ確認
 ` git branch`
+
+# コミットの仕方
+## ステージング領域へ移動(コミットするファイルの選定)
+` git add . `
+
+## コミット
+` git commit -m "this is comment"`
+
+## サーバーへプッシュ
+` git push origin dev`
